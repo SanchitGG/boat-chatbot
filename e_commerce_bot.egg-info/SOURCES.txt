@@ -1,0 +1,6 @@
+setup.py
+e_commerce_bot.egg-info/PKG-INFO
+e_commerce_bot.egg-info/SOURCES.txt
+e_commerce_bot.egg-info/dependency_links.txt
+e_commerce_bot.egg-info/requires.txt
+e_commerce_bot.egg-info/top_level.txt
